@@ -8,3 +8,4 @@ public/app.css
 .DS_Store
 *.log
 coverage/
+public/assets/
