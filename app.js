@@ -28,12 +28,11 @@ export function createApp({
   app.set('view engine', 'ejs');
   if (behindProxy) app.set('trust proxy', 1);
 
-  const tiles = 'https://tile.openstreetmap.org';
   app.use(helmet({
     contentSecurityPolicy: {
       directives: {
-        imgSrc: ["'self'", 'data:', 'blob:', tiles],
-        connectSrc: ["'self'", tiles],
+        imgSrc: ["'self'", 'data:', 'blob:'],
+        connectSrc: ["'self'"],
         styleSrc: ["'self'", "'unsafe-inline'"],
         fontSrc: ["'self'"],
         frameAncestors: ["'none'"],

@@ -181,3 +181,19 @@ test('частые сообщения и неверные пароли огра�
     assert.equal(response.status, i === 6 ? 429 : 400);
   }
 });
+
+test('главная страница включает все разделы, работы и новости из базы', async t => {
+  const {send} = await start(t);
+  const response = await send('/');
+  assert.equal(response.status, 200);
+  const html = await response.text();
+  for (const id of ['gallery','studio','news','contacts']) {
+    assert.ok(html.includes('id="' + id + '"'));
+    assert.equal(html.split('href="#' + id + '"').length >= 3, true);
+  }
+  assert.ok(html.includes(work.title));
+  assert.ok(html.includes(post.title));
+  assert.ok(html.includes(post.body));
+  assert.ok(!html.includes(password));
+  assert.equal((await (await send('/api/works')).json())[0].title, work.title);
+});
