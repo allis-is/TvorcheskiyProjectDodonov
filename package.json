@@ -1,0 +1,14 @@
+{
+  "name": "terra-ceramics",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=24.5.0" },
+  "scripts": {
+    "build": "node build.js",
+    "prestart": "npm run build",
+    "start": "node server.js",
+    "pretest": "npm run build",
+    "test": "node --test"
+  }
+}
