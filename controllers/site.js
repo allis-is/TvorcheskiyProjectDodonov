@@ -1,9 +1,12 @@
+import { districtClient } from '../services/map.js';
 import { Router } from 'express';
 import { rateLimit } from 'express-rate-limit';
 import { validateContact } from '../services/validation.js';
 
 export function siteRouter(store) {
   const router = Router();
+  const district = districtClient();
+  router.get('/api/map', async (req, res) => res.json(await district()));
 
   router.get('/', (req, res) => {
     res.render('home', { works: store.works.all(), news: store.news.all() });
