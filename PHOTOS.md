@@ -20,3 +20,7 @@
 | shelf.webp | [Галина Ласаева](https://www.pexels.com/photo/a-person-holding-white-ceramic-bowl-14341974/) |
 | kiln.webp | [Novirina](https://www.pexels.com/photo/handcrafted-ceramic-vases-on-display-29286721/) |
 | hands.webp | [igovar igovar](https://www.pexels.com/photo/close-up-of-a-person-forming-the-clay-on-a-pottery-wheel-18486386/) |
+
+## Схема района
+
+Карта использует геоданные [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) по [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), предоставленные [OpenFreeMap](https://openfreemap.org/) в формате [OpenMapTiles](https://openmaptiles.org/). В файле `data/district.json` сохранён фрагмент под той же лицензией ODbL 1.0. Из [исходного фрагмента 14/10427/5119](https://tiles.openfreemap.org/planet/20261227_080001_pt/14/10427/5119.pbf) выбраны здания, дороги, вода и зелёные участки. Геометрия преобразована в GeoJSON, координаты округлены до шести знаков. Точка мастерской условная.
