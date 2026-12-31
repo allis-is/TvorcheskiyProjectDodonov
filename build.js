@@ -8,5 +8,5 @@ await build({
   outdir: 'public',
   assetNames: 'assets/[name]-[hash]',
   loader: { '.woff2': 'file', '.woff': 'file', '.png': 'dataurl' },
-  logLevel: 'info'
+  logLevel: 'warning'
 });
